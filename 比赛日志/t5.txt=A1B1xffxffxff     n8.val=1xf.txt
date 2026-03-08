@@ -1,0 +1,10 @@
+t5.txt="A1B1"\xff\xff\xff     n8.val=1\xff\xff\xff              n17.val=1\xff\xff\xff
+t6.txt="A1B1"\xff\xff\xff	n9.val=2\xff\xff\xff              n18.val=2\xff\xff\xff
+t7.txt="A1B1"\xff\xff\xff 	n10.val=3\xff\xff\xff            n19.val=3\xff\xff\xff
+t8.txt="A1B1"\xff\xff\xff	n11.val=4\xff\xff\xff            n20.val=4\xff\xff\xff
+t9.txt="A1B1"\xff\xff\xff 	n12.val=5\xff\xff\xff            n21.val=5\xff\xff\xff
+t10.txt="A1B1"\xff\xff\xff 	n13.val=2\xff\xff\xff            n22.val=6\xff\xff\xff
+t11.txt="A1B1"\xff\xff\xff 	n14.val=3\xff\xff\xff            n23.val=7\xff\xff\xff
+t12.txt="A1B1"\xff\xff\xff 	n15.val=4\xff\xff\xff            n24.val=8\xf
+
+09 01 08 01 07 01 06 01 05 01 04 01 03 01 02 01 01 01 01 02 02 02 03 02 04 02 05 02 06 02 07 02 08 02 09 02 09 03 08 03 07 03 06 03 05 03 04 03 03 03 02 03 01 03 01 04 02 04 02 05 03 05 04 05 05 05 06 05 06 04 07 04 08 04 09 04 09 05 08 05 07 05 06 05 05 05 04 05 03 05 02 05 01 05 01 06 02 06 03 06 04 06 05 06 06 06 07 06 08 06 09 06 09 07 08 07 07 07 06 07 05 07 04 07 03 07 02 07 01 07 02 07 03 07 04 07 05 07 06 07 07 07 07 06 07 05 07 04 07 03 
